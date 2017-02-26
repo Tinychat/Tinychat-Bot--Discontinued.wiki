@@ -212,6 +212,7 @@
 * `roll` - Rolls the dice and give a number between 1-6.
 
 * `flip` - Flips a coin give heads/tails result.
+
 ###Always enabled.
 
 * `!pmme` - Bot will pm you, you can then provide the operator key or super key, If public commands are enabled you can use them too.
