@@ -181,6 +181,8 @@
 
 * `!now?` - shows info about the currently playing media.
 
+###Mod (Level 3+) commands, Normal users cannot play videos.
+
 * `!play (YouTube title, link or id)` - plays a YouTube or adds it to the playlist, play lily allen - the fear.
 
 * `!playsc (Soundcloud title or id)` - plays a Soundcloud or adds it to the playlist, playsc screaming woman.
