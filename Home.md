@@ -187,6 +187,15 @@
 
 * `!playsc (Soundcloud title or id)` - plays a Soundcloud or adds it to the playlist, playsc screaming woman.
 
+* `!pause` - pause the current video.
+
+* `!resume` - Resumes a video that's in pause mode.
+
+* `!stop` - stops the current video.
+
+* `!skip` - Skips the current video.
+
+* `!replay` - replays the last played tune.
 ###Tinychat API
 
 * `!spy (room name)` - shows status of a room, spy ruddernation.
