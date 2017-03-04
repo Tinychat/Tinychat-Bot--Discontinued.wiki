@@ -202,6 +202,8 @@
 
 * `!userspy (account)` - shows status of a Tinychat account, spy ruddernation.
 
+* `!room (room name)` - Shows the rooms ID.
+
 ###Other API's
 
 * `!urban (search term)` - finds a definition of a search term on urban dictionary, urban wanker.
