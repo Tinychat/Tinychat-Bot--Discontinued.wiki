@@ -1,4 +1,4 @@
-#Commands
+# Commands
 
 **super mod commands are ONLY available if the bot is using the room owner account,**
 **Also if you have Google Authenticator enabled on your account then you will need to disabled it for this to work!**
