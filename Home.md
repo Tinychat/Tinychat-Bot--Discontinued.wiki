@@ -14,8 +14,8 @@
 * **Bot controller has Level 4 - 5 commands public and PM**
 * **Public has Level 5 commands public and PM only if they're enabled**
 
-##Level 1
-###Owner/Super Commands.
+## Level 1
+### Owner/Super Commands.
 
 * `mod (account name)` - make a tinychat account a room moderator.
 
@@ -33,7 +33,7 @@
 
 * `reboot` - restarts the bot, useful if it stops functioning.
 
-##Level 2
+## Level 2
 
 * `public` - Enables or disables public commands.
 
@@ -45,9 +45,9 @@
 
 * `nick` - Change the bots display name.
 
-##Level 3
-###Moderator commands (Via Private Message.).
-###(Misc Commands)
+## Level 3
+### Moderator commands (Via Private Message.).
+### (Misc Commands)
 
 * `op (username)` - Gives a user bot controller abilities (Level 4).
 
@@ -77,7 +77,7 @@
 
 * * `playlist` - Displays the current count of songs in the current playlist, list playlist.
 
-###(Video/Audio Commands)
+### (Video/Audio Commands)
 
 * `up (key)` - cams the bot up.
 
@@ -89,7 +89,7 @@
 
 * `close (username)` - closes a users broadcast.
 
-###(Media Commands)
+### (Media Commands)
 
 * `top (number)` - creates a playlist from the most played tunes on last.fm
 
@@ -111,7 +111,7 @@
 
 * `delete (number or comma separated numbers)` - deletes tracks from the playlist delete 1,4,5.
 
-###(Anti-Spam)
+### (Anti-Spam)
 
 * `guests` - Allow/disallow guests to join the room. Guests will be banned if disallowed.
 
@@ -135,9 +135,9 @@
 
 * `lurkers` - enables/disables lurkers.
 
-##Level 4
+## Level 4
 
-###Level is provided by Level 3+, They can use command op (username).
+### Level is provided by Level 3+, They can use command op (username).
 
 * `pinfo` - Displays the playlist info - next track/title/length
 
@@ -149,7 +149,7 @@
 
 * `minfo` - displays the media's info - playlist length, track list, elapsed time, active track/threads
 
-##Level 5
+## Level 5
 
 * `opme (super key)` - super admin, only available if bot is using the room owner account (Level 1) - Super Admin.
 
@@ -161,9 +161,9 @@
 
 * `privatesc (YouTube title, link or id)` - Plays a private soundcloud song only for you.
 
-###Public commands which are used in the public chat only if they are enabled.
-##Level 5 - Public
-###Misc
+### Public commands which are used in the public chat only if they are enabled.
+## Level 5 - Public
+### Misc
 
 * `!fullscreen` - provide a link for where you can use fullscreen chat with no ads.
 
@@ -171,7 +171,7 @@
 
 * `!uptime` - shows how long the bot has been online.
 
-###Media
+### Media
 
 * `!who?` - Shows who is playing the video that is now playing.
 
@@ -181,7 +181,7 @@
 
 * `!now?` - shows info about the currently playing media.
 
-###Mod (Level 3+) commands, Normal users cannot play videos.
+### Mod (Level 3+) commands, Normal users cannot play videos.
 
 * `!play (YouTube title, link or id)` - plays a YouTube or adds it to the playlist, play lily allen - the fear.
 
@@ -196,7 +196,7 @@
 * `!skip` - Skips the current video.
 
 * `!replay` - replays the last played tune.
-###Tinychat API
+### Tinychat API
 
 * `!spy (room name)` - shows status of a room, spy ruddernation.
 
@@ -204,7 +204,7 @@
 
 * `!room (room name)` - Shows the rooms ID.
 
-###Other API's
+### Other API's
 
 * `!urban (search term)` - finds a definition of a search term on urban dictionary, urban wanker.
 
@@ -226,6 +226,6 @@
 
 * `flip` - Flips a coin give heads/tails result.
 
-###Always enabled.
+### Always enabled.
 
 * `!pmme` - Bot will pm you, you can then provide the operator key or super key, If public commands are enabled you can use them too.
