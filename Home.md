@@ -63,7 +63,7 @@
 
 * `list (list type)` - shows info about different lists/files, list mods
 
-###(Lists)
+### (Lists)
 
 * `list (type)` - Use the below types to display list.
 
