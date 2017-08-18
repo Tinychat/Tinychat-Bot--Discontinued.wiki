@@ -208,8 +208,6 @@
 
 * `!urban (search term)` - finds a definition of a search term on urban dictionary, urban wanker.
 
-* `!weather (city/country/zip/postal code)` - shows weather data for a given city, weather Copenhagen.
-
 * `!whois (ip address or domain)` - traces IP or domain, whois ruddernation.com.
 
 * `!advice` - Displays a random advice message.
